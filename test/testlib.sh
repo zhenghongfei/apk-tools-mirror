@@ -51,3 +51,4 @@ setup_apkroot() {
 }
 
 [ "$APK" ] || assert "APK environment variable not set"
+#APK="valgrind --leak-check=full --show-leak-kinds=all $APK"
